@@ -190,8 +190,7 @@ footer b{font-family:'Sansita Swashed',serif;font-size:20px;color:var(--red);dis
   <h2 id="tt">Termeni și condiții</h2>
   <details open><summary>Cum comanzi și cum plătești</summary>
     <p>Alegi produsele din coș, scrii numele tău și trimiți suma totală prin Revolut. La mesajul plății pui exact textul generat de coș: codurile produselor, numele tău, totalul și XP-ul câștigat.</p>
-    <p>Comanda e confirmată doar după ce plata ajunge la noi. Mergem pe principiul <b>primul venit, primul servit</b>, în ordinea plăților primite.</p>
-    <p>Fursecul croșetat (#16) se vinde maximum o bucată per comandă.</p></details>
+    <p>Comanda e confirmată doar după ce plata ajunge la noi. Mergem pe principiul <b>primul venit, primul servit</b>, în ordinea plăților primite.</p></details>
   <details><summary>Ridicarea comenzii</summary>
     <p>Comenzile se ridică <b>joi, 17 decembrie, între 18:00 și 20:00</b>. Dacă nu poți atunci, spune-ne la plată sau în mesaj și stabilim împreună alt moment.</p></details>
   <details><summary>Stoc și returnarea banilor</summary>
@@ -285,7 +284,6 @@ function body(p){
    ${multi?`<div class="var">Model: <b>${esc(code(p,x.v))}</b> ${esc(x.name)} ${x.rar?`<span class="rar ${esc(x.rar)}">${esc(x.rar)}</span>`:""}</div>`:`<div class="var">${esc(x.name)}</div>`}
    <div class="stock">${st}${multi?` · ${left2} din ${p.variants.length} modele disponibile`:""}</div>
    ${multi?`<div class="chips">${p.variants.map(v=>`<button data-go="${esc(v.v)}" class="${v.v===x.v?"on":""}${left(v)<=0?" x":""}" aria-label="${esc(v.name)}">${esc(code(p,v.v))}</button>`).join("")}</div>`:""}
-   ${p.max?`<span class="max1">Maximum ${esc(p.max)} pe comandă</span>`:""}
    <div class="qty"><button class="btn2" data-d="-1" aria-label="Scade" ${q?"":"disabled"}>−</button><output>${q}</output><button class="btn" data-d="1" aria-label="Adaugă ${esc(x.name)}" ${out||q>=Math.min(n,p.max||Infinity)?"disabled":""}>+</button><span>${q?"în coș":""}</span></div>`;
 }
 function card(p){
