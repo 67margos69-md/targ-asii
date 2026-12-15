@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Târgul handmade ASII</title>
+<meta name="claude:search" content="Un mic magazin online de Crăciun cu obiecte handmade făcute de studenți, grupate pe categorii cu galerie de modele: globuri, decorațiuni croșetate, origami, stickere, semne de carte și bilete la tombolă. Vizitatorii aleg produse după cod, văd prețul și stocul, apoi plătesc prin transfer cu codurile în mesaj. Arată ca o vitrină festivă roșu cu verde, cu un panou de administrare pentru stoc, puncte XP și tombolă.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf5,#14100e);--card:light-dark(#fff,#211a17);--ink:light-dark(#22140f,#f6ece4);--mute:light-dark(#6d5a52,#bba99f);--red:#b3121b;--redd:light-dark(#8e0d14,#e04a50);--grn:light-dark(#17703a,#4fc27a);--gold:#e7a63a;--line:light-dark(#ecdcd0,#3a2e29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.08;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button,input,select{font:inherit;font-size:16px}
+button{cursor:pointer;border:0;border-radius:12px;min-height:44px;padding:0 16px;font-weight:800}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input,select{min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card);color:var(--ink);width:100%}
+.btn{background:var(--red);color:#fff}.btn2{background:transparent;color:var(--ink);border:1.5px solid var(--line)}.btng{background:var(--grn);color:#fff}
+.note{font-size:13px;color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--red);color:#fff;position:relative;overflow:hidden}
+header .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center;padding-block:34px 40px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:60ch;margin:12px 0 0;color:#ffe9e4}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,#fff 0 14px,var(--red) 14px 28px)}
+.steps{display:grid;gap:10px;margin-top:20px;padding:0;list-style:none}
+.steps li{display:flex;gap:12px;align-items:flex-start;background:rgb(0 0 0/.16);border-radius:14px;padding:10px 14px}
+.steps b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--red);display:grid;place-items:center;font-family:Fredoka}
+.hero{position:relative;display:grid;justify-items:center;gap:6px}
+.dancer{width:min(100%,340px);height:auto;overflow:visible}
+.bubble{background:#fff;color:var(--red);font:600 18px Fredoka;border-radius:18px;padding:8px 16px;position:relative;box-shadow:0 6px 18px rgb(0 0 0/.2)}
+.bubble::after{content:"";position:absolute;left:50%;bottom:-9px;border:10px solid transparent;border-top-color:#fff;border-bottom:0;transform:translateX(-50%)}
+.go{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+.body{transform-origin:150px 400px;transform-box:view-box;animation:dance 1.1s ease-in-out infinite}
+.arm.l{transform-origin:128px 250px;transform-box:view-box;animation:wl .55s ease-in-out infinite alternate}
+.arm.r{transform-origin:172px 250px;transform-box:view-box;animation:wr .55s ease-in-out infinite alternate}
+.shadow{animation:sh 1.1s ease-in-out infinite;transform-origin:150px 404px;transform-box:view-box}
+.notes text{animation:fl 2.2s ease-in-out infinite}.notes text:nth-child(2){animation-delay:.6s}.notes text:nth-child(3){animation-delay:1.1s}
+@keyframes dance{0%,100%{transform:rotate(-9deg) translateY(0)}25%{transform:rotate(0) translateY(-16px)}50%{transform:rotate(9deg) translateY(0)}75%{transform:rotate(0) translateY(-16px)}}
+@keyframes wl{to{transform:rotate(28deg)}}@keyframes wr{to{transform:rotate(-28deg)}}
+@keyframes sh{25%,75%{transform:scaleX(.8)}}
+@keyframes fl{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-12px);opacity:1}}
+@media(max-width:760px){header .wrap{grid-template-columns:1fr}.hero{order:-1}.dancer{width:220px}}
+</style>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>Crăciun din Inimă de Student — târgul continuă online</h1>
+      <p>Au rămas obiecte făcute de mână de studenți la balul de caritate. Toți banii merg în aceeași cauză.</p>
+      <ol class="steps">
+        <li><b>1</b><span>Alege produsele de mai jos. Dă swipe pe poze ca să vezi toate modelele; fiecare model are un <strong>cod</strong> (de ex. #03B).</span></li>
+        <li><b>2</b><span>Trimite suma pe Revolut <span id="revLine">și scrie la mesaj codurile și numele tău</span>.</span></li>
+        <li><b>3</b><span>Confirmăm plata, scădem stocul și primești <strong>XP</strong> pentru bilete gratuite la tombolă.</span></li>
+      </ol>
+    </div>
+    <div class="hero">
+      <div class="bubble">Eu sunt premiul! 1 bilet = <b id="tp0">20</b> lei</div>
+      <svg class="dancer" viewBox="0 0 320 420" role="img" aria-label="Candy cane-ul croșetat de peste un metru, premiul tombolei, dansând">
+        <defs>
+          <pattern id="cs" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="44" height="44" fill="#fffaf4"/><rect width="22" height="44" fill="#d3141f"/></pattern>
+          <pattern id="cro" width="9" height="8" patternUnits="userSpaceOnUse"><path d="M1 1.5 4.5 6.5 8 1.5" fill="none" stroke="rgb(0 0 0/.16)" stroke-width="1.3"/></pattern>
+        </defs>
+        <ellipse cx="150" cy="404" rx="70" ry="9" fill="rgb(0 0 0/.18)" class="shadow"/>
+        <g class="body">
+          <g class="arm l"><path d="M128 250 Q92 238 70 200" fill="none" stroke="#fffaf4" stroke-width="9" stroke-linecap="round"/><circle cx="68" cy="196" r="11" fill="#fffaf4"/></g>
+          <g class="arm r"><path d="M172 250 Q208 236 228 196" fill="none" stroke="#fffaf4" stroke-width="9" stroke-linecap="round"/><circle cx="230" cy="192" r="11" fill="#fffaf4"/></g>
+          <path d="M150 372V130a62 62 0 0 1 124 0v34" fill="none" stroke="#7a0a10" stroke-width="64" stroke-linecap="round"/>
+          <path d="M150 372V130a62 62 0 0 1 124 0v34" fill="none" stroke="url(#cs)" stroke-width="56" stroke-linecap="round"/>
+          <path d="M150 372V130a62 62 0 0 1 124 0v34" fill="none" stroke="url(#cro)" stroke-width="56" stroke-linecap="round"/>
+          <g class="face"><circle cx="139" cy="214" r="6" fill="#22140f"/><circle cx="163" cy="214" r="6" fill="#22140f"/><circle cx="141" cy="212" r="2" fill="#fff"/><circle cx="165" cy="212" r="2" fill="#fff"/>
+          <ellipse cx="130" cy="230" rx="7" ry="4" fill="#ff8fa3" opacity=".8"/><ellipse cx="172" cy="230" rx="7" ry="4" fill="#ff8fa3" opacity=".8"/>
+          <path d="M140 232q11 12 22 0" fill="none" stroke="#22140f" stroke-width="3.5" stroke-linecap="round"/></g>
+          <g class="legs"><path d="M138 378l-12 22M162 378l12 22" stroke="#fffaf4" stroke-width="9" stroke-linecap="round"/><ellipse cx="120" cy="402" rx="14" ry="7" fill="#d3141f"/><ellipse cx="180" cy="402" rx="14" ry="7" fill="#d3141f"/></g>
+        </g>
+        <g class="notes" fill="#fff"><text x="40" y="120" font-size="34">♪</text><text x="262" y="268" font-size="28">♫</text><text x="22" y="320" font-size="22">✦</text><text x="286" y="70" font-size="20">✦</text></g>
+      </svg>
+      <a class="go" href="#" id="toTicket">Ia un bilet la tombolă ↓</a>
+    </div></div>
+  </div>
+  <div class="stripe"></div>
+</header>
+
+<style>
+.raffle{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin:28px auto 8px;background:var(--grn);color:#fff;border-radius:22px;padding:22px}
+.raffle h2{font-size:clamp(24px,3.4vw,34px)}
+.raffle p{margin:8px 0 0;color:#e9fff0}
+.cane{width:92px;height:150px}
+.xpbar{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.xpbar span{background:rgb(255 255 255/.18);border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
+@media(max-width:560px){.raffle{grid-template-columns:1fr}.cane{width:64px;height:104px}}
+</style>
+<div class="wrap">
+  <section class="raffle" aria-labelledby="rt">
+    <svg class="cane" viewBox="0 0 60 100" aria-hidden="true"><defs><pattern id="st" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="12" height="12" fill="#fff"/><rect width="6" height="12" fill="#d71920"/></pattern></defs><path d="M18 96V30a14 14 0 0 1 28 0v6" fill="none" stroke="url(#st)" stroke-width="12" stroke-linecap="round"/></svg>
+    <div>
+      <h2 id="rt">Tombola: un candy cane croșetat de peste 1 metru</h2>
+      <p>Mare, greu și făcut integral de mână. Cumpără un bilet (cod <strong>#10</strong>, la final) sau strânge XP: la fiecare <strong id="thr">20</strong> XP primești un bilet gratuit.</p>
+      <div class="xpbar"><span>Bilet: <span id="tp">20</span> lei</span><span>XP se adună la fiecare produs</span><span><span id="thr2">20</span> XP = 1 bilet gratuit</span></div>
+    </div>
+  </section>
+</div>
+
+<style>
+.shop{padding-block:22px 10px}
+.shop .hd{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.shop h2{font-size:clamp(26px,3.6vw,36px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.car::-webkit-scrollbar{display:none}
+.car>figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative}
+.car img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.sold img{filter:grayscale(1) opacity(.45)}
+.sold::after{content:"Vândut";position:absolute;inset:auto 0 44% 0;text-align:center;font:600 20px Fredoka;color:#fff;background:var(--red);padding:5px}
+.code{position:absolute;top:10px;left:10px;background:#fff;color:var(--red);font:600 18px Fredoka;border-radius:10px;padding:2px 10px}
+.cnt{position:absolute;top:10px;right:10px;background:rgb(0 0 0/.55);color:#fff;font-weight:800;font-size:13px;border-radius:999px;padding:3px 10px}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;min-height:40px;padding:0;border-radius:50%;background:rgb(255 255 255/.92);color:#22140f;font-size:22px;box-shadow:0 2px 8px rgb(0 0 0/.2)}
+.nav.l{left:8px}.nav.r{right:8px}.nav[hidden]{display:none}
+.dots{display:flex;gap:5px;justify-content:center;position:absolute;bottom:8px;left:0;right:0}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgb(255 255 255/.6)}.dots i.on{background:#fff;width:18px;border-radius:4px}
+.bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:19px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.price{font:600 22px Fredoka;color:var(--redd)}
+.old{font:600 16px Nunito,sans-serif;color:var(--mute);text-decoration-thickness:2px;margin-right:4px}
+.tag{font-size:13px;font-weight:800;border-radius:999px;padding:2px 10px;background:light-dark(#e9f5ec,#1d3324);color:var(--grn)}
+.var{font-size:15px}.var b{font-family:Fredoka;font-weight:600;color:var(--redd)}
+.stock{font-size:14px;color:var(--mute)}.low{color:var(--redd);font-weight:800}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips button{min-height:32px;padding:0 10px;font-size:13px;border-radius:999px;background:transparent;border:1.5px solid var(--line);color:var(--ink);font-weight:700}
+.chips button.on{border-color:var(--red);background:var(--red);color:#fff}.chips button.x{text-decoration:line-through;opacity:.55}
+.qty{display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:6px}
+.qty button{width:44px;padding:0;font-size:22px}
+.qty output{min-width:28px;text-align:center;font-weight:800;font-size:18px}
+.qty span{font-size:13px;color:var(--mute)}
+.rar{display:inline-block;font:600 13px Fredoka;letter-spacing:.02em;border-radius:999px;padding:2px 10px;color:#fff}
+.rar.Common{background:#4f8a5b}.rar.Rare{background:linear-gradient(135deg,#8fa3b8,#4d6178)}.rar.Legendary{background:linear-gradient(135deg,#f5b72e,#d9480f);box-shadow:0 0 10px rgb(245 183 46/.7)}
+.car .rar{position:absolute;bottom:26px;left:10px}
+.flash{animation:fl2 1.6s ease-out}@keyframes fl2{0%,40%{box-shadow:0 0 0 6px var(--gold)}100%{box-shadow:0 0 0 0 transparent}}
+.ticket{border-color:var(--grn);border-width:2.5px}
+</style>
+<main class="wrap shop">
+  <div class="hd">
+    <h2>Produse rămase</h2>
+    <span class="note" id="status">Se încarcă stocul…</span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="note" style="margin-top:14px">Prețurile, XP-ul și stocul le setează organizatorii; pot fi actualizate oricând.</p>
+</main>
+
+<style>
+#admin{display:none;padding-block:26px 30px;border-top:6px solid var(--grn);margin-top:20px}
+.adm #admin{display:block}
+#admin h2{font-size:30px;margin-bottom:4px}
+#admin h3{font-size:21px;margin:26px 0 10px}
+.panel{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.row>*{flex:1 1 160px}
+.row label{display:grid;gap:4px;font-size:14px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-size:13px;color:var(--mute)}
+td input{min-height:40px;padding:0 8px}
+.scroll{overflow-x:auto}
+.mini{min-height:38px;padding:0 12px;font-size:14px}
+#winner{font:600 26px Fredoka;color:var(--grn)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+
+<style>
+#bar{position:fixed;inset:auto 0 0 0;background:var(--card);border-top:2px solid var(--line);box-shadow:0 -8px 24px rgb(0 0 0/.12);z-index:5;transform:translateY(110%);transition:transform .2s}
+#bar.on{transform:none}
+#bar .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding-block:10px}
+#sum{font-weight:800}#sum small{display:block;font-weight:600;color:var(--mute);font-size:13px}
+#co{display:none;grid-column:1/-1;gap:10px}
+#bar.open #co{display:grid}
+#msg{background:light-dark(#fff3ec,#2a1f1b);border:1.5px dashed var(--red);border-radius:12px;padding:10px 12px;font-weight:800;overflow-wrap:anywhere}
+.act{display:flex;gap:8px;flex-wrap:wrap}.act>*{flex:1 1 140px;display:grid;place-items:center;text-decoration:none;text-align:center}
+#adm2{display:none;gap:8px}.adm #adm2{display:grid}
+</style>
+<div id="bar" role="region" aria-label="Coș">
+  <div class="wrap">
+    <div id="sum"></div>
+    <button class="btn" id="toggle">Vezi coșul</button>
+    <div id="co">
+      <label style="font-size:14px;font-weight:800">Numele tău<input id="nm" autocomplete="name" placeholder="Prenume Nume" list="bl"></label>
+      <datalist id="bl"></datalist>
+      <div><div class="note">Scrie exact asta la mesajul plății:</div><div id="msg"></div></div>
+      <div class="act">
+        <button class="btn2" id="copy">Copiază mesajul</button>
+        <a class="btn" id="rev" href="#" target="_blank" rel="noopener" style="border-radius:12px;min-height:44px;font-weight:800">Plătește pe Revolut</a>
+        <button class="btn2" id="clear">Golește</button>
+      </div>
+      
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const CATALOG=[{"id": "c01", "name": "Globuri decorate", "price": 20, "xp": 4, "variants": [{"v": "A", "name": "Glob cu quilling și brăduț", "imgs": ["im/glob-quilling.jpg"], "stock": 1}, {"v": "B", "name": "Glob om de zăpadă", "imgs": ["im/glob-om.jpg"], "stock": 2}, {"v": "C", "name": "Glob cu oglinzi (disco)", "imgs": ["im/glob-disco.jpg"], "stock": 1}, {"v": "D", "name": "Glob din hârtie, alb", "imgs": ["im/glob-hartie.jpg"], "stock": 1, "xp": 5}]}, {"id": "c02", "name": "Globuri din ață", "price": 15, "xp": 3, "variants": [{"v": "A", "name": "Roșu", "imgs": ["im/glob-rosu.jpg"], "stock": 2}, {"v": "B", "name": "Verde", "imgs": ["im/glob-verde.jpg"], "stock": 2}, {"v": "C", "name": "Alb", "imgs": ["im/glob-alb.jpg"], "stock": 1}]}, {"id": "c03", "name": "Brăduți croșetați", "price": 15, "xp": 5, "variants": [{"v": "A", "name": "Verde", "rar": "Common", "imgs": ["im/brad-verde.jpg"], "stock": 5}, {"v": "B", "name": "Argintiu cu sclipici", "rar": "Rare", "imgs": ["im/brad-gri.jpg"], "stock": 3}, {"v": "C", "name": "Roșu cu sclipici", "rar": "Legendary", "imgs": ["im/brad-rosu.jpg"], "stock": 1}]}, {"id": "c04", "name": "Steluțe și fulgi de nea", "price": 10, "xp": 2, "variants": [{"v": "A", "name": "Fulg origami bleu", "imgs": ["im/stea-albastra.jpg"], "stock": 1}, {"v": "B", "name": "Fulg origami albastru", "imgs": ["im/stea-albastru.jpg"], "stock": 1}, {"v": "C", "name": "Fulg origami mov", "imgs": ["im/stea-mov.jpg"], "stock": 1}, {"v": "D", "name": "Fulg origami alb", "imgs": ["im/stea-alba.jpg"], "stock": 1}, {"v": "E", "name": "Fulg origami galben", "imgs": ["im/stea-galbena.jpg"], "stock": 1}, {"v": "F", "name": "Fulg din quilling", "imgs": ["im/fulg-quilling.jpg"], "stock": 1}, {"v": "G", "name": "Fulg croșetat alb cu fundă", "imgs": ["im/fulg-alb.jpg"], "stock": 2}, {"v": "H", "name": "Fulg croșetat gri", "imgs": ["im/fulg-gri.jpg"], "stock": 1}, {"v": "I", "name": "Stea roșie din fetru", "imgs": ["im/stea-fetru.jpg"], "stock": 1}]}, {"id": "c05", "name": "Ornamente croșetate", "price": 10, "xp": 3, "variants": [{"v": "A", "name": "Baston candy cane", "imgs": ["im/baston.jpg"], "stock": 1}, {"v": "B", "name": "Bomboană mentă", "imgs": ["im/bomboana.jpg"], "stock": 2}, {"v": "C", "name": "Coroniță candy cane", "imgs": ["im/candy.jpg"], "stock": 1}, {"v": "D", "name": "Pereche coronițe verzi croșetate (se vând împreună)", "imgs": ["im/coronite.jpg"], "stock": 1}, {"v": "F", "name": "Glob croșetat cu sclipici", "imgs": ["im/glob-crosetat.jpg"], "stock": 1}, {"v": "G", "name": "Mini căciulă cu fular", "imgs": ["im/caciula.jpg"], "stock": 1}, {"v": "H", "name": "Spirală croșetată (verde, roșie sau albă)", "imgs": ["im/spirale.jpg"], "stock": 1}]}, {"id": "c06", "name": "Origami la pachet", "price": 20, "xp": 7, "variants": [{"v": "A", "name": "Cuplu de pinguini", "imgs": ["im/pinguini.jpg"], "stock": 1}, {"v": "B", "name": "Starter pack de Crăciun (brăduț 3D + figurină)", "imgs": ["im/starter-pack.jpg"], "stock": 1}]}, {"id": "c07", "name": "Ornamente rustice", "price": 10, "xp": 3, "variants": [{"v": "A", "name": "Coroniță din mărgele de lemn", "imgs": ["im/coronita-lemn.jpg"], "stock": 1}, {"v": "B", "name": "Con de brad decorat", "imgs": ["im/con-brad.jpg"], "stock": 1}]}, {"id": "c08", "name": "Aranjamente de masă cu lumânare LED", "price": 25, "xp": 8, "variants": [{"v": "A", "name": "Cu brăduț și con de brad", "imgs": ["im/aranj-a.jpg"], "stock": 1}, {"v": "B", "name": "Fulg cu globulețe roșii", "imgs": ["im/aranj-b.jpg"], "stock": 1}]}, {"id": "c09", "name": "Suporturi de pahar croșetate", "price": 15, "xp": 5, "variants": [{"v": "A", "name": "Roșu cu centru alb", "imgs": ["im/suport.jpg"], "stock": 1}, {"v": "B", "name": "Roșu cu fundiță albă", "imgs": ["im/suport-rosu.jpg"], "stock": 1}, {"v": "C", "name": "Verde cu fundiță roșie", "imgs": ["im/suport-verde.jpg"], "stock": 1}]}, {"id": "c10", "name": "Breloace brăduț croșetate", "price": 10, "xp": 3, "variants": [{"v": "A", "name": "Breloc brăduț cu mărgele", "imgs": ["im/breloc.jpg"], "stock": 2}]}, {"id": "c11", "name": "Pachet 3 stickere de iarnă", "price": 1, "xp": 0, "variants": [{"v": "A", "name": "Pisici și om de zăpadă + Oaie Moș Crăciun + Oaie cu instalație", "imgs": ["im/stickere.jpg"], "stock": 1}]}, {"id": "c12", "name": "Pachet 3 semne de carte", "price": 5, "xp": 1, "variants": [{"v": "A", "name": "Pisica cu lumini: multicolor, mov și galben", "imgs": ["im/semne.jpg"], "stock": 1}]}, {"id": "c13", "name": "Păsărele origami 3D", "price": 20, "xp": 5, "variants": [{"v": "A", "name": "Set păsărele origami 3D", "imgs": ["im/origami-3d.jpg"], "stock": 1}]}, {"id": "c14", "name": "Armata lui Moș Crăciun", "price": 15, "xp": 5, "variants": [{"v": "A", "name": "Set complet: 2 iepurași, 2 reni și un cățel", "imgs": ["im/armata.jpg"], "stock": 1}]}, {"id": "c15", "name": "Scrunchie pufos roșu cu alb", "price": 15, "xp": 2, "variants": [{"v": "A", "name": "Scrunchie roșu cu alb", "imgs": ["im/scrunchie-a.jpg"], "stock": 6}]}, {"id": "c16", "name": "Turtă dulce croșetată (jucărie de pluș)", "price": 60, "xp": 3, "variants": [{"v": "A", "name": "Turtă dulce cu căciuliță", "imgs": ["im/turta-dulce.jpg"], "stock": 3}]}, {"id": "c17", "name": "Corul ASII – Crăciun din Inimă de Student 2026", "price": 25, "xp": 5, "variants": [{"v": "A", "name": "CD cu colindele corului", "imgs": ["im/cd-1.jpg"], "stock": 6}, {"v": "B", "name": "Foaie cu programul de colinde", "imgs": ["im/cd-2.jpg"], "stock": 1, "price": 1, "xp": 0}]}, {"id": "c18", "name": "Bilet la tombolă", "price": 20, "xp": 0, "ticket": true, "variants": [{"v": "A", "name": "Un bilet = o șansă la candy cane-ul de peste 1 m", "imgs": [], "stock": null}]}];
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const num=id=>id.replace(/^c/,"");
+const code=(p,v)=>"#"+num(p.id)+((p.variants||[]).length>1?v:"");
+const key=n=>n.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const base=()=>Object.fromEntries(CATALOG.map(p=>[p.id,p]));
+let P=base(),S={rev:"",thr:20,next:1},B={},L=[],cart={},cur={},db=null,live=false;
+try{cart=JSON.parse(localStorage.getItem("cart2")||"{}")}catch(e){}
+const isAdm=()=>false;
+const list=()=>Object.values(P).sort((a,b)=>a.id<b.id?-1:1);
+const left=x=>x==null||x.stock==null||x.stock===""?Infinity:Number(x.stock);
+const pr=(p,x)=>Number(x&&x.price!=null?x.price:p.price),xpf=(p,x)=>Number(x&&x.xp!=null?x.xp:p.xp||0);
+const V=(p,v)=>(p.variants||[]).find(x=>x.v===v);
+const slides=p=>(p.variants||[]).flatMap(x=>(x.imgs&&x.imgs.length?x.imgs:[""]).map(src=>({x,src})));
+const ticketCode=()=>{const t=list().find(p=>p.ticket);return t?"#"+num(t.id):"#10"};
+
+const tk=`<svg viewBox="0 0 60 100" style="width:44%;height:auto;display:block;margin:28px auto" aria-hidden="true"><path d="M18 96V30a14 14 0 0 1 28 0v6" fill="none" stroke="url(#st)" stroke-width="12" stroke-linecap="round"/></svg>`;
+function body(p){
+  const sl=slides(p),i=Math.min(cur[p.id]||0,sl.length-1),x=sl[i].x,n=left(x),k=p.id+":"+x.v,q=cart[k]||0,out=n<=0,multi=p.variants.length>1;
+  const st=n===Infinity?"Disponibil oricând":out?"Vândut":`<span>${n===1?"Piesă unică":n+" în stoc"}</span>`;
+  const left2=p.variants.filter(v=>left(v)>0).length;
+  return `<h3>${esc(p.name)}</h3>
+   <div class="meta"><span class="price"><s class="old">${esc(pr(p,x)+5)} lei</s> ${esc(pr(p,x))} lei${multi?" / buc.":""}</span>${xpf(p,x)>0?`<span class="tag">+${esc(xpf(p,x))} XP</span>`:`<span class="tag">tombolă</span>`}</div>
+   ${multi?`<div class="var">Model: <b>${esc(code(p,x.v))}</b> ${esc(x.name)} ${x.rar?`<span class="rar ${esc(x.rar)}">${esc(x.rar)}</span>`:""}</div>`:`<div class="var">${esc(x.name)}</div>`}
+   <div class="stock">${st}${multi?` · ${left2} din ${p.variants.length} modele disponibile`:""}</div>
+   ${multi?`<div class="chips">${p.variants.map(v=>`<button data-go="${esc(v.v)}" class="${v.v===x.v?"on":""}${left(v)<=0?" x":""}" aria-label="${esc(v.name)}">${esc(code(p,v.v))}</button>`).join("")}</div>`:""}
+   <div class="qty"><button class="btn2" data-d="-1" aria-label="Scade" ${q?"":"disabled"}>−</button><output>${q}</output><button class="btn" data-d="1" aria-label="Adaugă ${esc(x.name)}" ${out||q>=n?"disabled":""}>+</button><span>${q?"în coș":""}</span></div>`;
+}
+function card(p){
+  const sl=slides(p),many=sl.length>1;
+  const figs=sl.map(({x,src})=>`<figure class="${left(x)<=0?"sold":""}">${src?`<img src="${esc(src)}" alt="${esc(x.name)}" loading="lazy">`:`<div style="aspect-ratio:1;background:var(--grn)">${tk}</div>`}<span class="code">${esc(code(p,x.v))}</span>${x.rar?`<span class="rar ${esc(x.rar)}">${esc(x.rar)}</span>`:""}</figure>`).join("");
+  return `<article class="card${p.ticket?" ticket":""}" data-id="${esc(p.id)}">
+   <div class="ph"><div class="car" tabindex="0" aria-label="Poze ${esc(p.name)}">${figs}</div>
+   ${many?`<span class="cnt"></span><button class="nav l" data-n="-1" aria-label="Poza anterioară">‹</button><button class="nav r" data-n="1" aria-label="Poza următoare">›</button><div class="dots">${sl.map(()=>"<i></i>").join("")}</div>`:""}</div>
+   <div class="bd">${body(p)}</div></article>`;
+}
+function chrome(el){
+  const p=P[el.dataset.id],sl=slides(p),i=Math.min(cur[p.id]||0,sl.length-1);
+  const c=el.querySelector(".cnt");if(c)c.textContent=`${i+1}/${sl.length}`;
+  el.querySelectorAll(".dots i").forEach((d,j)=>d.classList.toggle("on",j===i));
+  const l=el.querySelector(".nav.l"),r=el.querySelector(".nav.r");if(l){l.hidden=i===0;r.hidden=i===sl.length-1}
+}
+const upd=id=>{const el=document.querySelector(`.card[data-id="${id}"]`);if(!el)return;el.querySelector(".bd").innerHTML=body(P[id]);chrome(el)};
+function renderShop(){
+  $("#grid").innerHTML=list().map(card).join("");
+  document.querySelectorAll(".card").forEach(el=>{const c=el.querySelector(".car");c.scrollLeft=(cur[el.dataset.id]||0)*c.clientWidth;chrome(el);
+    c.addEventListener("scroll",()=>{const i=Math.round(c.scrollLeft/c.clientWidth);if(i!==(cur[el.dataset.id]||0)){cur[el.dataset.id]=i;upd(el.dataset.id)}},{passive:true})});
+  $("#thr").textContent=$("#thr2").textContent=S.thr||20;
+  const t=list().find(p=>p.ticket);$("#tp").textContent=$("#tp0").textContent=t?t.price:20;
+  $("#rt").nextElementSibling.querySelector("strong").textContent=ticketCode();
+  $("#revLine").textContent=S.rev?`la @${S.rev} și scrie la mesaj codurile și numele tău`:"și scrie la mesaj codurile și numele tău";
+  renderCart();
+}
+const go=(id,i)=>{const el=document.querySelector(`.card[data-id="${id}"] .car`);const n=slides(P[id]).length;i=Math.max(0,Math.min(n-1,i));el.scrollTo({left:i*el.clientWidth,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})};
+function lines(){return Object.entries(cart).map(([k,q])=>{const[id,v]=k.split(":"),p=P[id],x=p&&V(p,v);return q>0&&x?{p,x,q,k}:null}).filter(Boolean)}
+function renderCart(){
+  try{localStorage.setItem("cart2",JSON.stringify(cart))}catch(e){}
+  const ls=lines(),tot=ls.reduce((s,l)=>s+l.q*pr(l.p,l.x),0),xp=ls.reduce((s,l)=>s+l.q*xpf(l.p,l.x),0),cnt=ls.reduce((s,l)=>s+l.q,0);
+  $("#bar").classList.toggle("on",cnt>0);
+  $("#sum").innerHTML=`${cnt} ${cnt===1?"produs":"produse"} · ${tot} lei<small>+${xp} XP la confirmare</small>`;
+  const nm=$("#nm").value.trim();
+  $("#msg").textContent=`${ls.map(l=>`${code(l.p,l.x.v)}x${l.q}`).join(" ")} - ${nm||"Numele tău"}`;
+  const r=$("#rev");r.style.display=S.rev?"":"none";if(S.rev)r.href=`https://revolut.me/${encodeURIComponent(S.rev)}`;
+  r.textContent=S.rev?`Plătește ${tot} lei pe Revolut`:"";
+}
+$("#grid").addEventListener("click",e=>{
+  const el=e.target.closest(".card");if(!el)return;const id=el.dataset.id,p=P[id];
+  const nv=e.target.closest("[data-n]");if(nv){go(id,(cur[id]||0)+Number(nv.dataset.n));return}
+  const g=e.target.closest("[data-go]");if(g){go(id,slides(p).findIndex(s=>s.x.v===g.dataset.go));return}
+  const b=e.target.closest("button[data-d]");if(!b)return;
+  const sl=slides(p),x=sl[Math.min(cur[id]||0,sl.length-1)].x,k=id+":"+x.v;
+  cart[k]=Math.max(0,Math.min(left(x),(cart[k]||0)+Number(b.dataset.d)));if(!cart[k])delete cart[k];
+  upd(id);renderCart();
+});
+$("#grid").addEventListener("keydown",e=>{const c=e.target.closest(".car");if(!c)return;const id=c.closest(".card").dataset.id;if(e.key==="ArrowRight"){e.preventDefault();go(id,(cur[id]||0)+1)}if(e.key==="ArrowLeft"){e.preventDefault();go(id,(cur[id]||0)-1)}});
+addEventListener("resize",()=>document.querySelectorAll(".card").forEach(el=>{const c=el.querySelector(".car");c.scrollLeft=(cur[el.dataset.id]||0)*c.clientWidth}));
+$("#toTicket").onclick=e=>{e.preventDefault();const t=list().find(p=>p.ticket),el=t&&document.querySelector(`.card[data-id="${t.id}"]`);if(!el)return;el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+$("#toggle").onclick=()=>{const o=$("#bar").classList.toggle("open");$("#toggle").textContent=o?"Ascunde":"Vezi coșul"};
+$("#nm").oninput=renderCart;
+$("#clear").onclick=()=>{cart={};renderShop();$("#bar").classList.remove("open");$("#toggle").textContent="Vezi coșul"};
+$("#copy").onclick=async()=>{try{await navigator.clipboard.writeText($("#msg").textContent);$("#copy").textContent="Copiat ✓"}catch(e){$("#copy").textContent="Selectează textul manual"}setTimeout(()=>$("#copy").textContent="Copiază mesajul",2000)};
+
+/* ---------- admin ---------- */
+const say=t=>{$("#admMsg").textContent=t};
+const when=t=>new Date(t).toLocaleString("ro-RO",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"});
+function renderAdmin(){
+  document.body.classList.toggle("adm",isAdm());
+  if(!isAdm())return;
+  const bs=Object.values(B).sort((a,b)=>b.xp-a.xp);
+  $("#bl").innerHTML=bs.map(b=>`<option value="${esc(b.name)}">`).join("");
+  const thr=Number(S.thr)||20;
+  $("#buyers").innerHTML=bs.length?bs.map(b=>`<tr><td>${esc(b.name)}</td><td><strong>${esc(b.xp)}</strong></td><td>${(b.tickets||[]).length?(b.tickets||[]).map(n=>"#"+esc(n)).join(", "):"—"}</td><td>${esc(b.paid||0)} lei</td><td><button class="btng mini" data-redeem="${esc(b.id)}" ${b.xp>=thr?"":"disabled"}>${thr} XP → bilet</button></td></tr>`).join(""):`<tr><td colspan="5" class="note">Nicio vânzare încă.</td></tr>`;
+  $("#sales").innerHTML=L.length?L.slice().sort((a,b)=>b.ts-a.ts).map(s=>`<tr><td>${when(s.ts)}</td><td>${esc(s.name)}</td><td>${s.kind==="redeem"?"Bilet gratuit din XP":(s.items||[]).map(i=>`${esc(P[i.id]?code(P[i.id],i.v):i.id)}×${esc(i.q)}`).join(" ")}${(s.tickets||[]).length?` · bilete ${(s.tickets).map(n=>"#"+esc(n)).join(", ")}`:""}</td><td>${esc(s.total||0)} lei</td><td>${s.xp>0?"+":""}${esc(s.xp)}</td><td><button class="btn2 mini" data-undo="${esc(s.id)}">Anulează</button></td></tr>`).join(""):`<tr><td colspan="6" class="note">Nimic încă.</td></tr>`;
+  const f=document.activeElement;
+  if(!f||!f.closest("#prods"))$("#prods").innerHTML=list().map(p=>`<tr data-id="${esc(p.id)}" style="background:light-dark(#fff3ec,#2a1f1b)"><td><b>#${esc(num(p.id))}</b></td><td><input data-f="name" value="${esc(p.name)}"></td><td><input data-f="price" type="number" min="0" value="${esc(p.price)}"></td><td><input data-f="xp" type="number" min="0" value="${esc(p.xp)}"></td><td></td></tr>`+p.variants.map(v=>`<tr data-id="${esc(p.id)}" data-v="${esc(v.v)}"><td>${esc(code(p,v.v))}</td><td><input data-f="name" value="${esc(v.name)}"></td><td></td><td></td><td><input data-f="stock" type="number" min="0" value="${esc(v.stock??"")}"></td></tr>`).join("")).join("");
+  if(document.activeElement?.id!=="sRev")$("#sRev").value=S.rev||"";
+  if(document.activeElement?.id!=="sThr")$("#sThr").value=S.thr||20;
+}
+const need=()=>{if(!db||!live){say("Nu ești conectat la baza de date (deschide pagina din contul tău Claude).");return false}return true};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+async function setStock(id,v,d){const p=P[id];if(!p)return;const x=V(p,v);if(!x||x.stock==null||x.stock==='')return;const doc={...p,variants:p.variants.map(y=>y.v===v?{...y,stock:Number(y.stock)+d}:y)};await db.doc("products/"+id).set(doc);P[id]=doc}
+async function bump(n){const s=Number(S.next)||1;S.next=s+n;await db.doc("settings/main").set({...S});return Array.from({length:n},(_,i)=>s+i)}
+
+($("#paid")||document.createElement("i")).onclick=async()=>{
+  if(!need())return;
+  const name=$("#nm").value.trim(),ls=lines();
+  if(!name){say("Scrie numele cumpărătorului.");$("#nm").focus();return}
+  if(!ls.length)return;
+  for(const l of ls)if(left(l.x)<l.q){say(`Nu e destul stoc pentru ${code(l.p,l.x.v)}.`);return}
+  $("#paid").disabled=true;
+  try{
+    const k=key(name)||uid(),b={...(B[k]||{id:k,name,xp:0,paid:0,tickets:[]})};
+    const nt=ls.filter(l=>l.p.ticket).reduce((s,l)=>s+l.q,0),tickets=nt?await bump(nt):[];
+    const xp=ls.reduce((s,l)=>s+l.q*xpf(l.p,l.x),0),tot=ls.reduce((s,l)=>s+l.q*pr(l.p,l.x),0);
+    for(const l of ls)await setStock(l.p.id,l.x.v,-l.q);
+    b.name=name;b.xp=Number(b.xp)+xp;b.paid=Number(b.paid||0)+tot;b.tickets=[...(b.tickets||[]),...tickets];
+    await db.doc("buyers/"+k).set(b);
+    const id=uid();await db.doc("sales/"+id).set({id,kind:"sale",buyer:k,name,items:ls.map(l=>({id:l.p.id,v:l.x.v,q:l.q})),total:tot,xp,tickets,ts:Date.now()});
+    say(`Înregistrat: ${name}, ${tot} lei, +${xp} XP${tickets.length?`, bilete ${tickets.map(n=>"#"+n).join(", ")}`:""}.`);
+    cart={};$("#nm").value="";renderShop();
+  }catch(e){say("Nu s-a putut salva: "+(e.message||e))}
+  $("#paid").disabled=false;
+};
+($("#buyers")||document.createElement("i")).addEventListener("click",async e=>{
+  const k=e.target.closest("[data-redeem]")?.dataset.redeem;if(!k||!need())return;
+  const thr=Number(S.thr)||20,b={...B[k]};if(b.xp<thr)return;
+  try{const t=await bump(1);b.xp-=thr;b.tickets=[...(b.tickets||[]),...t];await db.doc("buyers/"+k).set(b);
+   const id=uid();await db.doc("sales/"+id).set({id,kind:"redeem",buyer:k,name:b.name,items:[],total:0,xp:-thr,tickets:t,ts:Date.now()});
+   say(`${b.name} a primit biletul gratuit #${t[0]}.`)}catch(err){say("Eroare: "+(err.message||err))}
+});
+($("#sales")||document.createElement("i")).addEventListener("click",async e=>{
+  const id=e.target.closest("[data-undo]")?.dataset.undo;if(!id||!need())return;
+  const btn=e.target;if(btn.dataset.sure!=="1"){btn.dataset.sure="1";btn.textContent="Sigur?";setTimeout(()=>{btn.dataset.sure="";btn.textContent="Anulează"},3000);return}
+  const s=L.find(x=>x.id===id);if(!s)return;
+  try{
+    for(const i of s.items||[])await setStock(i.id,i.v,i.q);
+    const b=B[s.buyer];if(b){const t=new Set(s.tickets||[]);await db.doc("buyers/"+s.buyer).set({...b,xp:Number(b.xp)-Number(s.xp),paid:Number(b.paid||0)-Number(s.total||0),tickets:(b.tickets||[]).filter(n=>!t.has(n))})}
+    await db.doc("sales/"+id).delete();say("Vânzare anulată, stocul și XP-ul au fost refăcute.");
+  }catch(err){say("Eroare: "+(err.message||err))}
+});
+($("#prods")||document.createElement("i")).addEventListener("change",async e=>{
+  const i=e.target.closest("input[data-f]");if(!i||!need())return;
+  const tr=i.closest("tr"),id=tr.dataset.id,vv=tr.dataset.v,f=i.dataset.f;let v=i.value.trim();
+  if(f!=="name")v=v===""?(f==="stock"?null:0):Math.max(0,Number(v));
+  const p=P[id],doc=vv?{...p,variants:p.variants.map(x=>x.v===vv?{...x,[f]:v}:x)}:{...p,[f]:v};
+  try{await db.doc("products/"+id).set(doc);P[id]=doc;say(`Salvat ${vv?code(p,vv):"#"+num(id)}.`);renderShop()}catch(err){say("Eroare: "+(err.message||err))}
+});
+($("#saveSet")||document.createElement("i")).onclick=async()=>{if(!need())return;try{await db.doc("settings/main").set({...S,rev:$("#sRev").value.trim().replace(/^@/,""),thr:Math.max(1,Number($("#sThr").value)||20)});say("Setări salvate.")}catch(e){say("Eroare: "+(e.message||e))}};
+($("#draw")||document.createElement("i")).onclick=()=>{
+  const all=Object.values(B).flatMap(b=>(b.tickets||[]).map(n=>({n,name:b.name})));
+  if(!all.length){$("#winner").textContent="Niciun bilet încă.";return}
+  const w=all[crypto.getRandomValues(new Uint32Array(1))[0]%all.length];
+  $("#winner").textContent=`Biletul #${w.n} — ${w.name}`;
+};
+
+addEventListener("hashchange",()=>{renderAdmin();renderShop()});
+renderShop();renderAdmin();
+
+/* ---------- live data ---------- */
+const tmr=setTimeout(()=>{if(!live)$("#status").textContent="Stoc actualizat de organizatori"},10000);
+(async()=>{
+  db=window.claude&&window.claude.use?await window.claude.use("db"):null;
+  if(!db){clearTimeout(tmr);$("#status").textContent="Stoc actualizat de organizatori";return}
+  const fail=e=>{$("#status").textContent="Stoc actualizat de organizatori"};
+  db.collection("products").onSnapshot(s=>{
+    clearTimeout(tmr);live=true;
+    const n={};s.docs.forEach(d=>{const v=d.data();if(Array.isArray(v.variants))n[d.id]={...v,id:d.id}});P={...base(),...n};
+    $("#status").textContent="Stoc actualizat live";renderShop();renderAdmin();
+  },fail);
+  db.doc("settings/main").onSnapshot(s=>{if(s.exists)S={...S,...s.data()};renderShop();renderAdmin()},()=>{});
+  db.collection("buyers").onSnapshot(s=>{B={};s.docs.forEach(d=>{const v=d.data();B[d.id]={...v,id:d.id}});renderAdmin()},()=>{});
+  db.collection("sales").onSnapshot(s=>{L=s.docs.map(d=>({...d.data(),id:d.id}));renderAdmin()},()=>{});
+})();
+}
+</script>
+</body>
+</html>
