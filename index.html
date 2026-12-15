@@ -281,7 +281,7 @@ function body(p){
   const left2=p.variants.filter(v=>left(v)>0).length;
   return `<h3>${esc(p.name)}</h3>
    <div class="meta"><span class="price"><s class="old">${esc(pr(p,x)+5)} lei</s> ${esc(pr(p,x))} lei${multi?" / buc.":""}</span>${xpf(p,x)>0?`<span class="tag">+${esc(xpf(p,x))} XP</span>`:`<span class="tag">tombolă</span>`}</div>
-   ${multi?`<div class="var">Model: <b>${esc(code(p,x.v))}</b> ${esc(x.name)} ${x.rar?`<span class="rar ${esc(x.rar)}">${esc(x.rar)}</span>`:""}</div>`:`<div class="var">${esc(x.name)}</div>`}
+   ${multi?`<div class="var">Model: <b>${esc(code(p,x.v))}</b> ${esc(x.name)} ${x.rar?`<span class="rar ${esc(x.rar)}">${esc(x.rar)}</span>`:""}</div>`:x.name!==p.name?`<div class="var">${esc(x.name)}</div>`:""}
    <div class="stock">${st}${multi?` · ${left2} din ${p.variants.length} modele disponibile`:""}</div>
    ${multi?`<div class="chips">${p.variants.map(v=>`<button data-go="${esc(v.v)}" class="${v.v===x.v?"on":""}${left(v)<=0?" x":""}" aria-label="${esc(v.name)}">${esc(code(p,v.v))}</button>`).join("")}</div>`:""}
    <div class="qty"><button class="btn2" data-d="-1" aria-label="Scade" ${q?"":"disabled"}>−</button><output>${q}</output><button class="btn" data-d="1" aria-label="Adaugă ${esc(x.name)}" ${out||q>=Math.min(n,p.max||Infinity)?"disabled":""}>+</button><span>${q?"în coș":""}</span></div>`;
